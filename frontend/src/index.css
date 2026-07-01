@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =====================================
+   SYE_OCR 宪法强制全局样式
+   ===================================== */
+
+/* 宪法 §2.1: 全局锁死字族 */
+* {
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    'Microsoft YaHei UI',
+    sans-serif !important;
+}
+
+/* 宪法 §2.2: 表格零边框线 — Bento Box 大留白视觉隔离 */
+table,
+th,
+td {
+  border: none !important;
+}
+
+/* 宪法 §2.2: 禁止文本截断 — Stretch 自伸缩协定 */
+.data-table-cell {
+  overflow: visible !important;
+  text-overflow: clip !important;
+  white-space: normal !important;
+}
+
+/* 宪法 §2.4: 聚焦环 — Apple 风格蓝色 */
+*:focus-visible {
+  outline: 2px solid #0071E3;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* 滚动条 — 暗黑沉浸式数据观测台 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #38383A;
+  border-radius: 3px;
+}

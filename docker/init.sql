@@ -1,0 +1,3 @@
+CREATE DATABASE IF NOT EXISTS sye_ocr
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;

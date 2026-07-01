@@ -1,0 +1,19 @@
+# 智能视觉数据吞吐与交叉审计系统 (SYE_OCR)
+
+node_modules/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+*.db
+data/images/*
+!data/images/.gitkeep
+data/templates/*
+!data/templates/.gitkeep
+dist/
+build/
+.vite/
+*.log
+.DS_Store
